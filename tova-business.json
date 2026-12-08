@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-08T23:48:28.081Z",
+  "slug": "4pawscatmotel",
+  "name": "4 Paws Cat Motel - Cattery near Christchurch Airport",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Pet shops",
+    "niche": "pet shops",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "0275420056",
+    "email": "4pawscat@gmail.com",
+    "address": "577 Pound Rd, Christchurch",
+    "hours": [
+      "Monday - Friday 8am - 10am"
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/784118998404298"
+  },
+  "about": {
+    "overview": "4 Paws Cat Motel is a cattery in Yaldhurst, Christchurch specialising in cat accommodation. Near Christchurch airport, we can cater to all your needs, short or long term.",
+    "services": [
+      "\"Exclusively for cats\"",
+      "Price Per Night",
+      "Single cat per night charge - $20",
+      "Vaccination",
+      "Special Announcements",
+      "Happy and Warm... or Cool!"
+    ]
+  },
+  "before": {
+    "url": "http://4pawscatmotel.co.nz/",
+    "domain": "4pawscatmotel.co.nz",
+    "finalUrl": "http://4pawscatmotel.co.nz/",
+    "title": "4 Paws Cat Motel | Cattery Near Christchurch Airport",
+    "pages": 7,
+    "score": 47,
+    "assessedAt": "2026-12-08T11:41:17.456Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://4pawscatmotel.co.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "legacy-markup",
+        "title": "Built with legacy page techniques",
+        "evidence": "17 deprecated tags and 3 layout tables found (modern sites use responsive CSS)."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "4 of 7 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/4-paws-cat-motel-cattery-near-christchurch-airpo/",
+    "repoUrl": "https://github.com/tova-studio/4-paws-cat-motel-cattery-near-christchurch-airpo",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-08T23:48:28.081Z"
+  }
+}
